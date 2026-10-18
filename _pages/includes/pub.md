@@ -49,6 +49,10 @@ Yingjian Liu†, **Jiang Li**†, Xiaoping Wang, Zhigang Zeng
 SCIENCE CHINA Information Sciences (``SCIS``), 2023 [CAAI-A]  
 [![](https://img.shields.io/badge/dynamic/json?logo=Google%20Scholar&url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2FLijfrank%2Flijfrank.github.io@google-scholar-stats%2Fgs_data.json&query=$['publications']['NesqTz8AAAAJ:rbGdIwl2e6cC']['num_citations']&labelColor=f6f6f6&color=9cf&style=flat&label=Citations)](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=NesqTz8AAAAJ&citation_for_view=NesqTz8AAAAJ:rbGdIwl2e6cC) [![](https://img.shields.io/github/languages/code-size/lijfrank/EmotionIC?style=social)](https://github.com/lijfrank/EmotionIC)
 
+- <a href="" class="no-underline">Joint masked reconstruction and contrastive learning for mining interactions between proteins</a>  
+**Jiang Li**, Siyuan Zhang, Weibin Feng, Xiaoping Wang  
+IEEE Transactions on Artificial Intelligence (``TAI``), 2026 [CAAI-B]
+
 - <a href="https://doi.org/10.1016/j.neucom.2023.126427" class="no-underline">GraphMFT: A graph network based multimodal fusion technique for emotion recognition in conversation</a>  
 **Jiang Li**, Xiaoping Wang, Guoqing Lv, Zhigang Zeng  
 Neurocomputing (``NEUCOM``), 2023 [CAAI-B]  
@@ -79,9 +83,13 @@ Chao Yang, Xiaoping Wang, Zhanfei Chen, **Jiang Li**, Nan Qin, Tingwen Huang, Zh
 SCIENCE CHINA Information Sciences (``SCIS``), 2025 [CAAI-A]  
 [![](https://img.shields.io/badge/dynamic/json?logo=Google%20Scholar&url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2FLijfrank%2Flijfrank.github.io@google-scholar-stats%2Fgs_data.json&query=$['publications']['NesqTz8AAAAJ:qsWQJNntlusC']['num_citations']&labelColor=f6f6f6&color=9cf&style=flat&label=Citations)](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=NesqTz8AAAAJ&citation_for_view=NesqTz8AAAAJ:qsWQJNntlusC)
 
-- <a href="" class="no-underline">AGFI-Net: Adaptive graph feature interaction network for event-based action recognition</a>  
+- <a href="https://doi.org/10.1109/TCSVT.2026.3727891" class="no-underline">AGFI-Net: Adaptive graph feature interaction network for event-based action recognition</a>  
 Weibin Feng, Xiaoping Wang, Siyuan Zhang, Hongzhi Huang, Xin Zhan, **Jiang Li**  
 IEEE Transactions on Circuits and Systems for Video Technology (``TCSVT``), 2026 [CAAI-B]
+
+- <a href="https://doi.org/10.1016/j.knosys.2026.117117" class="no-underline">SVG-Mamba: An efficient local-to-global sparse voxel graph mamba for event stream recognition</a>  
+Weibin Feng, Xiaoping Wang, Xin Zhan, Hongzhi Huang, Siyuan Zhang, **Jiang Li**  
+Knowledge-Based Systems (``KBS``), 2026 [CAAI-B]
 
 ## Conference Paper
 
@@ -123,10 +131,6 @@ The 4th International Conference on Neuromorphic Computing (``ICNC 2025``), Chen
 **Jiang Li**  
 In Preparation, 2025
 
-- <a href="" class="no-underline">Joint masked reconstruction and contrastive learning for mining interactions between proteins</a>  
-**Jiang Li**, Siyuan Zhang, Weibin Feng, Xiaoping Wang  
-In Submission, 2025
-
 - <a href="" class="no-underline">Extracting inter-protein interactions via multitasking graph structure learning</a>  
 **Jiang Li**, Weibin Feng, Siyuan Zhang, Xiaoping Wang  
 In Submission, 2025
@@ -135,10 +139,6 @@ In Submission, 2025
 Fusheng Yu†, **Jiang Li**†, Xiaoping Wang, Depeng Li, Xin Zhan, Shaojin Wu, Junjie Zhang  
 In Submission, 2025  
 [![](https://img.shields.io/badge/dynamic/json?logo=Google%20Scholar&url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2FLijfrank%2Flijfrank.github.io@google-scholar-stats%2Fgs_data.json&query=$['publications']['NesqTz8AAAAJ:hHIA4WEVY-EC']['num_citations']&labelColor=f6f6f6&color=9cf&style=flat&label=Citations)](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=NesqTz8AAAAJ&citation_for_view=NesqTz8AAAAJ:hHIA4WEVY-EC) [![](https://img.shields.io/github/languages/code-size/lijfrank/SFCHD-SCALE?style=social)](https://github.com/lijfrank/SFCHD-SCALE)
-
-- <a href="" class="no-underline">ELGA-GMamba: An efficient local-to-global awareness graph mamba for object recognition with event-based cameras</a>  
-Weibin Feng, Xiaoping Wang, Xin Zhan, Hongzhi Huang, Siyuan Zhang, **Jiang Li**  
-In Submission, 2025
 
 - <a href="" class="no-underline">SAMDepth: Sparse-adaptive monocular depth estimation combining events and frames</a>  
 Siyuan Zhang, Xiaoping Wang, Weibin Feng, Honggang Yang, Hongzhi Huang, **Jiang Li**  
