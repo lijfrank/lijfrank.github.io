@@ -1,6 +1,6 @@
 name: Get Citation Data
 
-on: 
+on:
   schedule:
     - cron: '0 8 * * *'
   workflow_dispatch:
@@ -9,24 +9,23 @@ jobs:
   build:
     runs-on: ubuntu-latest
     permissions:
-      contents: write 
-      
+      contents: write
     steps:
       - uses: actions/checkout@v7
-      
-      - name: Install Reqs
+
+      - name: Install system dependencies
         run: |
           sudo apt-get update
           sudo apt-get install -y python3-setuptools python3-venv
 
-      - name: Set up Python environment
+      - name: Prepare Python venv
         run: |
           python3 -m venv venv
           source venv/bin/activate
           pip install --upgrade pip
           pip install -r google_scholar_crawler/requirements.txt
 
-      - name: Run Crawler and Push Results
+      - name: Run crawler & push to google-scholar-stats
         timeout-minutes: 15
         env:
           GOOGLE_SCHOLAR_ID: ${{ secrets.GOOGLE_SCHOLAR_ID }}
@@ -34,21 +33,22 @@ jobs:
         run: |
           source venv/bin/activate
           python3 google_scholar_crawler/main.py
-          
+
+          # 切换到 results，初始化 git，消除警告
           cd ./results
           git init
+          git config --local init.defaultBranch main
+          git config --local advice.defaultBranchName false
           git config --local user.name "${GITHUB_ACTOR}"
           git config --local user.email "${GITHUB_ACTOR}@users.noreply.github.com"
-          
-          # 【修复3】使用 GitHub 官方推荐的 x-access-token 格式，更稳定
-          export remote_repo="https://x-access-token:${{ secrets.PROFILE_PAT }}@github.com/${GITHUB_REPOSITORY}.git"
-          
+
+          export remote_repo="https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git"
+
           git add *.json
-          
           if git diff --cached --quiet; then
-            echo "✅ No changes to commit, skipping push."
+            echo "✅ No changes, skip push"
           else
             git commit -m "Updated Citation Data"
             git push "${remote_repo}" HEAD:google-scholar-stats --force
-            echo "✅ Successfully pushed to google-scholar-stats branch."
+            echo "✅ Push success to google-scholar-stats"
           fi
