@@ -3,15 +3,22 @@ from bibtexparser import Library
 import sys
 sys.modules["bibtexparser.bibdatabase"] = type("mod", (), {"BibDatabase": Library})
 
-from scholarly import scholarly, MaxTriesExceededException
+from scholarly import scholarly
 import json
 from datetime import datetime
 import os
 
+# 稳妥捕获：从 scholarly._proxy_generator 拿异常
+try:
+    from scholarly._proxy_generator import MaxTriesExceededException
+except ImportError:
+    class MaxTriesExceededException(Exception):
+        pass
+
 def main():
     gs_id = os.environ.get("GOOGLE_SCHOLAR_ID")
     if not gs_id:
-        raise RuntimeError("GOOGLE_SCHOLAR_ID environment variable is missing")
+        raise RuntimeError("GOOGLE_SCHOLAR_ID environment variable missing")
 
     try:
         author: dict = scholarly.search_author_id(gs_id)
@@ -19,7 +26,10 @@ def main():
         author["updated"] = str(datetime.now())
         author["publications"] = {v["author_pub_id"]: v for v in author["publications"]}
     except MaxTriesExceededException:
-        print("⚠️ Google Scholar fetch failed, keep existing file")
+        print("⚠️ Google Scholar fetch blocked, skip update, keep old files")
+        return
+    except Exception as e:
+        print(f"⚠️ Other error: {e}")
         return
 
     os.makedirs("results", exist_ok=True)
