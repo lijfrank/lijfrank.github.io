@@ -41,7 +41,7 @@ jobs:
           git config --local user.email "${GITHUB_ACTOR}@users.noreply.github.com"
           
           # 【修复3】使用 GitHub 官方推荐的 x-access-token 格式，更稳定
-          export remote_repo="https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git"
+          export remote_repo="https://x-access-token:${{ secrets.PROFILE_PAT }}@github.com/${GITHUB_REPOSITORY}.git"
           
           git add *.json
           

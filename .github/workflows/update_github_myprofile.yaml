@@ -15,12 +15,12 @@ jobs:
       run: |
         cd ./github_myprofile_updater
         python3 update.py
-        git config --local init.defaultBranch main
+        git config --global init.defaultBranch main
         git init
         git config --local user.name "${GITHUB_ACTOR}"
         git config --local user.email "${{ github.actor }}@users.noreply.github.com"
 
-        export remote_repo="https://${GITHUB_ACTOR}:${{ secrets.GHRS_GITHUB_API_TOKEN }}@github.com/lijfrank/lijfrank.git"
+        export remote_repo="https://${GITHUB_ACTOR}:${{ secrets.PROFILE_PAT }}@github.com/lijfrank/lijfrank.git"
 
         git add README.md
         git commit -m "update my description automatically"
