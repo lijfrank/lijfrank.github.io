@@ -2,6 +2,7 @@
 <div class="scroll-container">
 2026  
 <ul>
+<li><i>2026.12</i>, one paper is accepted by AAAI 2027, congratulations to Hanjun 🎉</li>
 <li><i>2026.09</i>, one paper is accepted by KBS, congratulations to Weibin 🎉</li>
 <li><i>2026.09</i>, one paper is accepted by TAI 🎉</li>
 <li><i>2026.08</i>, one paper is accepted by TCSVT, congratulations to Weibin 🎉</li>

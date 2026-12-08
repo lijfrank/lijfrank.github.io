@@ -126,6 +126,10 @@ The 4th International Conference on Neuromorphic Computing (``ICNC 2025``), Chen
 Hongzhi Huang, Xiaoping Wang, Weibin Feng, Xin Zhan, **Jiang Li**  
 The 4th International Conference on Neuromorphic Computing (``ICNC 2025``), Chengdu, China, December 12-14, 2025
 
+- <a href="" class="no-underline">Babel-Eval: Evaluating LLM robustness to code-mixing & expression barriers for migrant-worker service access</a>  
+Hanjun Luo, Jiaheng Wen, Huaye Zeng, Feiyang Wu, Chengxi Zhang, Junting Mao, Haobo Zhang, Zhimu Huang, Yingbin Jin, Yu Yao, Hanrong Zhang, Lixing Lin, Yuhan Lu, Jialin Li, **Jiang Li**, Hanan Salam  
+The 41st Annual AAAI Conference on Artificial Intelligence (``AAAI 2027``) AISI Track, Montréal, Canada, February 16–23, 2027 [CAAI-A]  
+
 ## Other Paper
 - <a href="" class="no-underline">Hypergraph missing modality learning for conversational affect detection</a>  
 **Jiang Li**  
@@ -146,10 +150,6 @@ In Submission, 2026
 
 - <a href="" class="no-underline">Staged learning for fine-grained emotion classification</a>  
 Denggao Qin, Xiaoping Wang, Zheyi Zhang, **Jiang Li**, Zhigang Zeng  
-In Submission, 2026
-
-- <a href="" class="no-underline">Babel-Eval: Evaluating LLM robustness to code-mixing & expression barriers for migrant-worker service access</a>  
-Hanjun Luo, Jiaheng Wen, Huaye Zeng, Feiyang Wu, Chengxi Zhang, Junting Mao, Haobo Zhang, Zhimu Huang, Yingbin Jin, Yu Yao, Hanrong Zhang, Lixing Lin, Yuhan Lu, Jialin Li, **Jiang Li**, Hanan Salam  
 In Submission, 2026
 
 <!-- ## Invention Patent
