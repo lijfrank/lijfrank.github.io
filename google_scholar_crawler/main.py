@@ -8,7 +8,6 @@ import json
 from datetime import datetime
 import os
 
-# 稳妥捕获：从 scholarly._proxy_generator 拿异常
 try:
     from scholarly._proxy_generator import MaxTriesExceededException
 except ImportError:
@@ -43,6 +42,9 @@ def main():
     }
     with open("results/gs_data_shieldsio.json", "w", encoding="utf-8") as outfile:
         json.dump(shieldio_data, outfile, ensure_ascii=False, indent=2)
+
+    with open("results/.ok", "w") as f:
+        f.write("1")
 
 if __name__ == "__main__":
     main()

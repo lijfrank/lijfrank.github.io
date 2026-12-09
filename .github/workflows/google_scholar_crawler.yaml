@@ -34,7 +34,11 @@ jobs:
           source venv/bin/activate
           python3 google_scholar_crawler/main.py
 
-          # 切换到 results，初始化 git，消除警告
+          if [ ! -f "results/.ok" ]; then
+            echo "ℹ️ Crawler did not produce new data, stop here."
+            exit 0
+          fi
+
           cd ./results
           git init
           git config --local init.defaultBranch main
