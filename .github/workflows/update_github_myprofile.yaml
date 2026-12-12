@@ -6,10 +6,8 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      # 【修正 2】v7 不存在，会导致 Action 立即失败。请使用稳定的 v4。
       - uses: actions/checkout@v4
 
-      # 【优化 1】使用官方推荐的 setup-python，更稳定且自动处理 Python 环境
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
@@ -18,34 +16,38 @@ jobs:
       - name: Install Dependencies
         run: |
           python -m pip install --upgrade pip
-          # 如果你的 update.py 需要额外库（如 requests, PyGithub），请取消下一行注释并确保有 requirements.txt
+          # 如果 update.py 需要第三方库，请取消下一行注释
           # pip install -r github_myprofile_updater/requirements.txt
 
       - name: Run Updater and Push
         env:
-          # GITHUB_ACTOR 是 GitHub Actions 的默认环境变量，无需手动传入，直接使用即可
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }} # 【优化 2】优先使用内置 Token，比 PAT 更安全
-          # 如果必须用 PAT，请保留下一行并注释掉上一行
-          # PROFILE_PAT: ${{ secrets.PROFILE_PAT }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }} # 推荐使用内置 Token，更安全
         run: |
+          # 1. 进入脚本目录并运行
           cd ./github_myprofile_updater
           python3 update.py
           
-          # 【修正 3】checkout 后已经是 git 仓库，无需再次 git init
+          # 2. 🚨 关键：回到仓库根目录进行 Git 操作！
+          cd ..
+
+          # 3. 配置 Git 用户信息 (无需 git init，checkout 已经做好了)
           git config --local user.name "${{ github.actor }}"
           git config --local user.email "${{ github.actor }}@users.noreply.github.com"
 
-          # 【优化 3】使用动态变量代替硬编码的仓库名，提高通用性
-          export remote_repo="https://x-access-token:${{ env.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+          # 4. 🚨 关键：使用 -f (force) 强制添加被 .gitignore 忽略的文件
+          # 假设 update.py 修改的是根目录的 README.md，请使用: git add -f README.md
+          # 假设 update.py 修改的是子目录的 README.md，请使用: git add -f github_myprofile_updater/README.md
+          # 请根据你的实际情况选择下面其中一行，删除另一行：
+          git add -f README.md
+          # git add -f github_myprofile_updater/README.md
 
-          git add README.md
-          
-          # 【修正 4】如果没有文件被修改，git commit 会报错导致 Workflow 失败。先检查是否有变更。
+          # 5. 检查是否有实际变更，避免无意义的 commit 导致报错
           if git diff --cached --quiet; then
             echo "✅ No changes to README.md, skip commit and push."
           else
             git commit -m "chore: update my description automatically [skip ci]"
-            # 【修正 5】移除 --force。强制推送主分支极其危险，容易覆盖他人的修改或导致历史丢失。
-            git push "${remote_repo}" HEAD:main
+            
+            # 6. 正常推送即可，绝对不要对 main 分支使用 --force
+            git push origin HEAD:main
             echo "✅ Push success to main branch."
           fi
