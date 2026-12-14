@@ -1,3 +1,12 @@
+# 垫片：先模拟 bibtexparser.bibdatabase，骗过 scholarly
+import sys
+from types import ModuleType
+
+fake_bibdatabase = ModuleType("bibtexparser.bibdatabase")
+# scholarly 只需要 BibDatabase 这个符号存在，不一定真的用来生成 bibtex
+fake_bibdatabase.BibDatabase = dict
+sys.modules["bibtexparser.bibdatabase"] = fake_bibdatabase
+
 from scholarly import scholarly
 import json
 from datetime import datetime
