@@ -35,7 +35,11 @@ Conference: MM
 
 - List2 of <a href="https://lijfrank.github.io/attaches/CAAI2.html" class="no-underline">Academic Journals and Conferences</a> Recommended by CAAI (Jiang Li)
 
-- List of <a href="attaches/CAAI.pdf" class="no-underline">Academic Journals and Conferences</a> Recommended by CAAI
+- List of <a href="https://lijfrank.github.io/attaches/CCF.html" class="no-underline">Academic Journals and Conferences</a> Recommended by CCF (Jiang Li)
+
+- List2 of <a href="https://lijfrank.github.io/attaches/CCF2.html" class="no-underline">Academic Journals and Conferences</a> Recommended by CCF (Jiang Li)
+
+- List of <a href="https://lijfrank.github.io/attaches/CAAI.pdf" class="no-underline">Academic Journals and Conferences</a> Recommended by CAAI
 
 - Extension of <a href="https://github.com/lijfrank/CAAI-Rank-Display" class="no-underline">CAAI Rank Display</a> (Jiang Li)
 
@@ -43,13 +47,9 @@ Conference: MM
 
 - List of <a href="https://portal.core.edu.au/conf-ranks/?search=&by=all&source=CORE2023&sort=arank&page=1" class="no-underline">Academic Conferences</a> Recommended by ICORE (CORE)
 
-- List of <a href="attaches/TH-CPL.pdf" class="no-underline">Academic Journals and Conferences</a> Recommended by THU-CS
+- List of <a href="https://lijfrank.github.io/attaches/TH-CPL.pdf" class="no-underline">Academic Journals and Conferences</a> Recommended by THU-CS
 
-- List of <a href="https://lijfrank.github.io/attaches/CCF.html" class="no-underline">Academic Journals and Conferences</a> Recommended by CCF (Jiang Li)
-
-- List2 of <a href="https://lijfrank.github.io/attaches/CCF2.html" class="no-underline">Academic Journals and Conferences</a> Recommended by CCF (Jiang Li)
-
-- List of <a href="attaches/CCF.pdf" class="no-underline">Academic Journals and Conferences</a> Recommended by CCF
+- List of <a href="https://lijfrank.github.io/attaches/CCF.pdf" class="no-underline">Academic Journals and Conferences</a> Recommended by CCF
 
 - Deadline of Academic Conferences (<a href="https://ccfddl.github.io/" class="no-underline">Version 1</a> - <a href="https://ccfddl.top/" class="no-underline">2</a>) Recommended by CCF
 
