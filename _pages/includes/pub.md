@@ -65,7 +65,7 @@ Knowledge-Based Systems (``KBS``), 2024 [CAAI-T2]
 
 - <a href="https://doi.org/10.1016/j.engappai.2023.107530" class="no-underline">A dual-stream recurrence-attention network with global–local awareness for emotion recognition in textual dialog</a>  
 **Jiang Li**, Xiaoping Wang, Zhigang Zeng  
-Engineering Applications of Artificial Intelligence (``EAAI``), 2023 [CAAI-T2]  
+Engineering Applications of Artificial Intelligence (``EAAI``), 2023 [CAAI-T3]  
 [![](https://img.shields.io/badge/dynamic/json?logo=Google%20Scholar&url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2FLijfrank%2Flijfrank.github.io@google-scholar-stats%2Fgs_data.json&query=$['publications']['NesqTz8AAAAJ:txeM2kYbVNMC']['num_citations']&labelColor=f6f6f6&color=9cf&style=flat&label=Citations)](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=NesqTz8AAAAJ&citation_for_view=NesqTz8AAAAJ:txeM2kYbVNMC) [![](https://img.shields.io/github/languages/code-size/lijfrank/DualRAN?style=social)](https://github.com/lijfrank/DualRAN)
 
 - <a href="https://doi.org/10.1109/TCSS.2024.3477531" class="no-underline">Producing considerate responses: Progressive staged training for emotional support conversation</a>  
