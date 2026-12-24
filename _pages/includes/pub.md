@@ -49,9 +49,10 @@ Yingjian Liu†, **Jiang Li**†, Xiaoping Wang, Zhigang Zeng
 SCIENCE CHINA Information Sciences (``SCIS``), 2023 [CAAI-T1]  
 [![](https://img.shields.io/badge/dynamic/json?logo=Google%20Scholar&url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2FLijfrank%2Flijfrank.github.io@google-scholar-stats%2Fgs_data.json&query=$['publications']['NesqTz8AAAAJ:rbGdIwl2e6cC']['num_citations']&labelColor=f6f6f6&color=9cf&style=flat&label=Citations)](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=NesqTz8AAAAJ&citation_for_view=NesqTz8AAAAJ:rbGdIwl2e6cC) [![](https://img.shields.io/github/languages/code-size/lijfrank/EmotionIC?style=social)](https://github.com/lijfrank/EmotionIC)
 
-- <a href="" class="no-underline">Joint masked reconstruction and contrastive learning for mining interactions between proteins</a>  
+- <a href="https://doi.org/10.1109/TAI.2026.3768498" class="no-underline">Joint masked reconstruction and contrastive learning for mining interactions between proteins</a>  
 **Jiang Li**, Siyuan Zhang, Weibin Feng, Xiaoping Wang  
 IEEE Transactions on Artificial Intelligence (``TAI``), 2026 [CAAI-T3]
+[![](https://img.shields.io/github/languages/code-size/lijfrank/JmcPPI?style=social)](https://github.com/lijfrank/JmcPPI)
 
 - <a href="https://doi.org/10.1016/j.neucom.2023.126427" class="no-underline">GraphMFT: A graph network based multimodal fusion technique for emotion recognition in conversation</a>  
 **Jiang Li**, Xiaoping Wang, Guoqing Lv, Zhigang Zeng  
@@ -138,6 +139,7 @@ In Preparation, 2025
 - <a href="" class="no-underline">Extracting inter-protein interactions via multitasking graph structure learning</a>  
 **Jiang Li**, Weibin Feng, Siyuan Zhang, Xiaoping Wang  
 In Submission, 2025
+[![](https://img.shields.io/github/languages/code-size/lijfrank/MgslaPPI?style=social)](https://github.com/lijfrank/MgslaPPI)
 
 - <a href="https://arxiv.org/abs/2306.02098" class="no-underline">Large, complex, and realistic safety clothing and helmet detection: Dataset and method</a>  
 Fusheng Yu†, **Jiang Li**†, Xiaoping Wang, Depeng Li, Xin Zhan, Shaojin Wu, Junjie Zhang  
